@@ -1,0 +1,17 @@
+{
+    "files.associations": {
+        "*.vstxt": "ini",
+        "stdint.h": "c",
+        "server.h": "c",
+        "unistd.h": "c",
+        "socket.h": "c",
+        "pthread.h": "c",
+        "algorithm": "c",
+        "atomic": "cpp",
+        "*.tcc": "cpp",
+        "cstdint": "cpp",
+        "random": "cpp",
+        "serverstring.h": "c"
+    },
+    "cmake.configureOnOpen": true
+}

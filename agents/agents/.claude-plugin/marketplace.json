@@ -1,0 +1,17 @@
+{
+  "name": "sagae",
+  "owner": { "name": "sagae", "email": "user@example.com" },
+  "metadata": { "description": "sagae internal Claude Code plugins" },
+  "plugins": [
+    {
+      "name": "proxmox",
+      "source": "./plugins/proxmox",
+      "description": "Read-only skill and server code for the sagae internal Proxmox cluster; the MCP tools are served through the tower plugin"
+    },
+    {
+      "name": "tower",
+      "source": "./plugins/tower",
+      "description": "Thin HTTP registration of the local tower control server, the single merged MCP endpoint for Claude Code"
+    }
+  ]
+}
